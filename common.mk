@@ -186,7 +186,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES_DEBUG += \
     bootctl
 
-$(call soong_config_set_bool,QTI_GPT_UTILS,USE_BSG_FRAMEWORK,false)
+$(call soong_config_set_bool,QTI_GPT_UTILS,USE_BSG_FRAMEWORK,true)
 
 # Camera
 PRODUCT_PACKAGES += \
@@ -225,10 +225,6 @@ PRODUCT_PACKAGES += \
     qns.fstab \
     sensor_json_transfer.sh \
     ueventd.qcom.rc
-
-# Configstore
-PRODUCT_PACKAGES += \
-    disable_configstore
 
 # Display
 PRODUCT_PACKAGES += \
