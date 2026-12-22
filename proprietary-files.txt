@@ -27,8 +27,6 @@ vendor/etc/acdbdata/Sony_tama_Hdmi_cal.acdb
 vendor/etc/acdbdata/Sony_tama_Headset_cal.acdb
 vendor/etc/acdbdata/adsp_avs_config.acdb
 vendor/etc/acdbdata/workspaceFile_Sony_tama.qwsp
-vendor/lib64/libacdbloader.so;DUMMY_SHARED_LIB
-vendor/lib/libacdbloader.so;DUMMY_SHARED_LIB
 
 # ADSP
 vendor/bin/adsprpcd
@@ -147,14 +145,12 @@ vendor/lib64/librebuffering.so
 # Bluetooth
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti
 vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc
-vendor/lib/hw/android.hardware.bluetooth@1.0-impl-qti.so;DUMMY_SHARED_LIB
 vendor/lib/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so
 vendor/lib/hw/vendor.qti.hardware.bluetooth_sar@1.0-impl.so
 vendor/lib/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so
 vendor/lib/btaudio_offload_if.so
 vendor/lib/libbluetooth_audio_session_qti.so
 vendor/lib/vendor.qti.hardware.bluetooth_sar@1.0.so
-vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so;DUMMY_SHARED_LIB
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so
@@ -164,7 +160,6 @@ vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so
 
 # Cacao
 vendor/lib/libcacao_common.so
-vendor/lib/libcacao_process_ctrl.so;DUMMY_SHARED_LIB
 vendor/lib/vendor.somc.hardware.camera.cacao@1.0.so
 vendor/lib/vendor.somc.hardware.camera.cacao@2.0.so
 vendor/lib/vendor.somc.hardware.camera.cacao@3.0.so
@@ -246,8 +241,6 @@ vendor/lib/libcamxstatscore.so
 vendor/lib/libcamxswprocessalgo.so
 vendor/lib/libcamxtintlessalgo.so
 vendor/lib/libcom.qti.chinodeutils.so
-vendor/lib/libexcal_core.so;DUMMY_SHARED_LIB
-vendor/lib/libexcal_system.so;DUMMY_SHARED_LIB
 vendor/lib/libmmcamera_faceproc.so;DISABLE_CHECKELF
 vendor/lib/libmmcamera_faceproc2.so
 vendor/lib/libsomc_alfortlp.so
@@ -257,13 +250,11 @@ vendor/lib/libsomc_bordeauxrsc.so
 vendor/lib/libsomc_buttercake.so
 vendor/lib/libsomc_buttercakersc.so
 vendor/lib/libsomc_camerahal.so
-vendor/lib/libsomc_camerapal.so;DUMMY_SHARED_LIB
 vendor/lib/libsomc_canele.so
 vendor/lib/libsomc_canelersc.so
 vendor/lib/libsomc_cheesescone.so
 vendor/lib/libsomc_cheesesconersc.so
 vendor/lib/libsomc_chokoballcmn.so
-vendor/lib/libsomc_chokoballpal.so;DUMMY_SHARED_LIB
 vendor/lib/libsomc_financier.so
 vendor/lib/libsomc_financierrsc.so
 vendor/lib/libsomc_madeleine_core.so
@@ -308,10 +299,8 @@ vendor/lib64/libcamxfdengine.so
 vendor/lib64/libcamxstatscore.so
 vendor/lib64/libcamxswprocessalgo.so
 vendor/lib64/libcamxtintlessalgo.so
-vendor/lib64/libexcal_core.so;DUMMY_SHARED_LIB
 vendor/lib64/libmmcamera_faceproc.so
 vendor/lib64/libmmcamera_faceproc2.so
-vendor/lib64/libsomc_camerapal.so;DUMMY_SHARED_LIB
 
 # Camera firmware
 vendor/firmware/CAMERA_ICP.elf
@@ -612,8 +601,6 @@ vendor/lib/libgnsspps.so
 vendor/lib/libgps.utils.so
 vendor/lib/libizat_client_api.so
 vendor/lib/libizat_core.so
-vendor/lib/liblbs_core.so;DUMMY_SHARED_LIB
-vendor/lib/libloc_api_v02.so;DUMMY_SHARED_LIB
 vendor/lib/libloc_core.so
 vendor/lib/liblocation_api.so
 vendor/lib/liblowi_client.so
@@ -638,8 +625,6 @@ vendor/lib64/libgnsspps.so
 vendor/lib64/libgps.utils.so
 vendor/lib64/libizat_client_api.so
 vendor/lib64/libizat_core.so
-vendor/lib64/liblbs_core.so;DUMMY_SHARED_LIB
-vendor/lib64/libloc_api_v02.so;DUMMY_SHARED_LIB
 vendor/lib64/libloc_core.so
 vendor/lib64/liblocation_api.so
 vendor/lib64/liblowi_client.so
@@ -1206,7 +1191,6 @@ vendor/lib/libsnsapi.so
 vendor/lib/libsnsdiaglog.so
 vendor/lib/libssc.so
 vendor/lib/libssc_default_listener.so
-vendor/lib/sensors.ssc.so;DUMMY_SHARED_LIB
 vendor/lib/vendor.qti.hardware.sensorscalibrate@1.0.so
 vendor/lib64/hw/vendor.qti.hardware.sensorscalibrate@1.0-impl.so
 vendor/lib64/android.hardware.sensors@2.0-impl.so
@@ -1219,7 +1203,6 @@ vendor/lib64/libsnsapi.so
 vendor/lib64/libsnsdiaglog.so
 vendor/lib64/libssc.so
 vendor/lib64/libssc_default_listener.so
-vendor/lib64/sensors.ssc.so;DUMMY_SHARED_LIB
 vendor/lib64/vendor.qti.hardware.sensorscalibrate@1.0.so
 
 # Sensor configs

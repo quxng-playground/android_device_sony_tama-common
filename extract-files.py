@@ -19,6 +19,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
+    'vendor/sony/apollo',
     'device/sony/tama-common',
     'hardware/qcom-caf/sdm845',
     'hardware/qcom-caf/wlan',
@@ -71,9 +72,11 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .regex_replace('/product/framework/', '/system_ext/framework/'),
     'system_ext/lib/libwfdmmsrc_system.so': blob_fixup()
+        .add_needed('libaudiobase.so')
         .add_needed('libgui_shim.so'),
     'system_ext/lib/libwfdservice.so': blob_fixup()
-        .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V4-cpp.so'),
+        .add_needed('libwfdservice_shim.so')
+        .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V6-cpp.so'),
     ('system_ext/lib/lib-imsvideocodec.so', 'system_ext/lib64/lib-imsvideocodec.so'): blob_fixup()
         .add_needed('libgui_shim.so'),
     'system_ext/lib64/libwfdnative.so': blob_fixup()
